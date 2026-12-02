@@ -1,0 +1,141 @@
+{
+ "title": "Warum ist der Himmel blau?",
+ "palette": [
+  "#0b3d91",
+  "#1e6fd9",
+  "#ff8a3d"
+ ],
+ "segments": [
+  {
+   "text": "Warum ist der Himmel eigentlich blau? Die Antwort ist überraschend.",
+   "emoji": "🤔",
+   "wort": "Warum blau?",
+   "info": [
+    "Frage",
+    "?"
+   ],
+   "szene": "tag",
+   "requisit": "fragezeichen"
+  },
+  {
+   "text": "Sonnenlicht sieht weiß aus, aber es enthält alle Farben des Regenbogens.",
+   "emoji": "🌈",
+   "wort": "Alle Farben",
+   "info": [
+    "Farben im Licht",
+    "7"
+   ],
+   "szene": "tag",
+   "requisit": "regenbogen"
+  },
+  {
+   "text": "In der Atmosphäre trifft das Licht auf winzige Stickstoff- und Sauerstoffmoleküle.",
+   "emoji": "🌍",
+   "wort": "Moleküle",
+   "info": [
+    "Stickstoff in Luft",
+    "78 %"
+   ],
+   "szene": "tag",
+   "requisit": "molekuele"
+  },
+  {
+   "text": "Diese Moleküle streuen kurzwelliges Licht viel stärker als langwelliges.",
+   "emoji": "💫",
+   "wort": "Streuung",
+   "info": [
+    "Wellenlänge Blau",
+    "450 nm"
+   ],
+   "szene": "tag",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Blaues Licht wird dabei mehr als fünfmal so stark gestreut wie rotes.",
+   "emoji": "🔵",
+   "wort": "5× stärker",
+   "info": [
+    "Blau vs. Rot",
+    "5×"
+   ],
+   "szene": "tag",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Das Blau wird kreuz und quer über den ganzen Himmel verteilt. Egal wohin du schaust, es kommt bei dir an.",
+   "emoji": "👀",
+   "wort": "Überall",
+   "info": [
+    "Richtungen",
+    "360°"
+   ],
+   "szene": "tag",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Aber Moment: Violett hat eine noch kürzere Wellenlänge. Warum ist der Himmel dann nicht lila?",
+   "emoji": "🟣",
+   "wort": "Und Lila?",
+   "info": [
+    "Wellenlänge Violett",
+    "400 nm"
+   ],
+   "szene": "daemmerung",
+   "requisit": "fragezeichen"
+  },
+  {
+   "text": "Die Sonne schickt weniger violettes Licht, und unsere Augen sind für Blau viel empfindlicher.",
+   "emoji": "👁️",
+   "wort": "Unsere Augen",
+   "info": [
+    "Farbzapfen im Auge",
+    "3"
+   ],
+   "szene": "daemmerung",
+   "requisit": "auge"
+  },
+  {
+   "text": "Und beim Sonnenuntergang? Dann legt das Licht einen viel längeren Weg durch die Luft zurück.",
+   "emoji": "🌅",
+   "wort": "Langer Weg",
+   "info": [
+    "Weg durch Luft",
+    "bis 38×"
+   ],
+   "szene": "abend",
+   "requisit": ""
+  },
+  {
+   "text": "Das meiste Blau ist unterwegs schon weggestreut. Übrig bleiben Rot und Orange.",
+   "emoji": "🧡",
+   "wort": "Rot bleibt",
+   "info": [
+    "Übrig",
+    "Rot"
+   ],
+   "szene": "abend",
+   "requisit": ""
+  },
+  {
+   "text": "Dieser Effekt heißt Rayleigh-Streuung. Folge für jeden Tag neues Wissen!",
+   "emoji": "🧠",
+   "wort": "Rayleigh",
+   "info": [
+    "Entdeckt",
+    "1871"
+   ],
+   "szene": "nacht",
+   "requisit": "globus"
+  }
+ ],
+ "caption": "Warum ist der Himmel blau und nicht lila? 🌈 Die Antwort heißt Rayleigh-Streuung. Wusstest du das schon?",
+ "hashtags": [
+  "#wissen",
+  "#lernenmittiktok",
+  "#physik",
+  "#himmel",
+  "#sonnenuntergang",
+  "#fakten",
+  "#wusstestdu"
+ ]
+}
