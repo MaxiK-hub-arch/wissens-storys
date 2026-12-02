@@ -1,2 +1,24 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Verbindung erfolgreich – Wissens Storys</title></head><body style="font-family:sans-serif;max-width:720px;margin:40px auto;line-height:1.5">
-<h1>✅ Verbindung mit TikTok erfolgreich</h1><p>Du kannst dieses Fenster jetzt schließen.</p></body></html>
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Verbindung mit TikTok – Wissens Storys</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="font-family:sans-serif;max-width:720px;margin:40px auto;line-height:1.5;padding:0 16px">
+<h1 id="h">Verbindung mit TikTok</h1>
+<p id="msg"></p>
+<textarea id="code" readonly style="width:100%;height:80px;font-size:16px;display:none"></textarea>
+<p><button id="copy" style="display:none;font-size:18px;padding:10px 20px">Code kopieren</button></p>
+<script>
+const q = new URLSearchParams(location.search);
+const code = q.get('code'), err = q.get('error');
+const msg = document.getElementById('msg'), box = document.getElementById('code'), btn = document.getElementById('copy');
+if (code) {
+  document.getElementById('h').textContent = '✅ Verbindung erfolgreich';
+  msg.textContent = 'Kopiere diesen Code und füge ihn im Upload-Programm ein:';
+  box.value = code; box.style.display = 'block'; btn.style.display = 'inline-block';
+  btn.onclick = () => { box.select(); navigator.clipboard.writeText(code); btn.textContent = 'Kopiert ✓'; };
+} else if (err) {
+  msg.textContent = 'Die Anmeldung wurde abgebrochen: ' + (q.get('error_description') || err);
+} else {
+  msg.textContent = 'Diese Seite wird nach der Anmeldung bei TikTok angezeigt.';
+}
+</script>
+<p><a href="./">Startseite</a> · <a href="datenschutz.html">Datenschutz</a></p>
+</body></html>
