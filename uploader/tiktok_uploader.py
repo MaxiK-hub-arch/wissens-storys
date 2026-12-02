@@ -80,26 +80,43 @@ def store_token(cfg, r):
     save(cfg)
 
 
-def cmd_setup():
+def cmd_setup(key=None):
+    """Client Key als Argument oder Eingabe. Secret aus ~/.wissens-storys/secret.txt
+    (wird danach gelöscht) oder verdeckte Eingabe."""
     cfg = load()
-    cfg["client_key"] = input("Client Key: ").strip()
-    cfg["client_secret"] = getpass.getpass("Client Secret (wird nicht angezeigt): ").strip()
+    cfg["client_key"] = (key or input("Client Key: ")).strip()
+    sf = CFG.parent / "secret.txt"
+    if sf.exists():
+        cfg["client_secret"] = sf.read_text(encoding="utf-8-sig").strip()
+        sf.unlink()
+    else:
+        cfg["client_secret"] = getpass.getpass("Client Secret (wird nicht angezeigt): ").strip()
+    if not cfg["client_secret"]:
+        sys.exit("Kein Client Secret gefunden.")
     save(cfg)
     print(f"Gespeichert in {CFG}")
 
 
-def cmd_login():
+def auth_url(cfg):
+    return AUTH_URL + "?" + urllib.parse.urlencode({
+        "client_key": cfg["client_key"], "scope": SCOPES, "response_type": "code",
+        "redirect_uri": REDIRECT, "state": secrets.token_urlsafe(16)})
+
+
+def cmd_login(code=None):
+    """ohne Code: Anmeldeadresse ausgeben; mit Code (oder ganzer Rückleitungsadresse): Token holen"""
     cfg = load()
     if not cfg.get("client_key"):
         sys.exit("Bitte zuerst: python tiktok_uploader.py setup")
-    state = secrets.token_urlsafe(16)
-    url = AUTH_URL + "?" + urllib.parse.urlencode({
-        "client_key": cfg["client_key"], "scope": SCOPES, "response_type": "code",
-        "redirect_uri": REDIRECT, "state": state})
-    print("Im Browser öffnet sich TikTok. Klick dort auf „Erlauben“.")
-    webbrowser.open(url)
-    print(url)
-    code = input("Danach den Code von der Bestätigungsseite hier einfügen: ").strip()
+    if not code:
+        url = auth_url(cfg)
+        print("Diese Adresse öffnen und bei TikTok auf „Erlauben“ klicken:")
+        print(url)
+        if sys.stdin.isatty():
+            webbrowser.open(url)
+            code = input("Danach den Code von der Bestätigungsseite hier einfügen: ").strip()
+        else:
+            return
     if "code=" in code:  # ganze Adresse eingefügt
         q = urllib.parse.parse_qs(urllib.parse.urlparse(code).query)
         code = q["code"][0]
@@ -166,9 +183,9 @@ def main():
     if not a:
         sys.exit(__doc__)
     if a[0] == "setup":
-        cmd_setup()
+        cmd_setup(a[1] if len(a) > 1 else None)
     elif a[0] == "login":
-        cmd_login()
+        cmd_login(a[1] if len(a) > 1 else None)
     elif a[0] == "post":
         priv = a[a.index("--privacy") + 1] if "--privacy" in a else None
         rest = [x for x in a[1:] if x != "--privacy" and x != priv]
