@@ -1,0 +1,93 @@
+{
+ "title": "Warum funkeln Sterne?",
+ "palette": [
+  "#0b1640",
+  "#2c3577",
+  "#ffd23f"
+ ],
+ "segments": [
+  {
+   "text": "Warum funkeln Sterne, aber Planeten kaum?",
+   "wort": "Funkeln?",
+   "info": [
+    "Frage",
+    "?"
+   ],
+   "szene": "daemmerung",
+   "requisit": "fragezeichen",
+   "pose": "denken"
+  },
+  {
+   "text": "Sterne sind so weit weg, dass ihr Licht bei uns fast wie aus einem einzigen Punkt ankommt.",
+   "wort": "Ein Punkt",
+   "info": [
+    "Nächster Stern",
+    "4,2 Lj"
+   ],
+   "szene": "nacht",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Auf dem Weg zu deinem Auge muss dieses Licht durch unsere unruhige Atmosphäre.",
+   "wort": "Unruhige Luft",
+   "info": [
+    "Luftschicht",
+    "~100 km"
+   ],
+   "szene": "nacht",
+   "requisit": "globus"
+  },
+  {
+   "text": "Warme und kalte Luftschichten lenken das Licht ständig ein kleines bisschen ab.",
+   "wort": "Ablenkung",
+   "info": [
+    "Luft",
+    "warm + kalt"
+   ],
+   "szene": "nacht",
+   "requisit": "molekuele"
+  },
+  {
+   "text": "Deshalb springt der Lichtpunkt hin und her und wird mal heller, mal dunkler.",
+   "wort": "Szintillation",
+   "info": [
+    "Fachbegriff",
+    "Szintillation"
+   ],
+   "szene": "nacht",
+   "requisit": "auge",
+   "pose": "staunen"
+  },
+  {
+   "text": "Planeten sind viel näher. Sie erscheinen als winzige Scheibe, und die Schwankungen gleichen sich aus.",
+   "wort": "Kleine Scheibe",
+   "info": [
+    "Planetenlicht",
+    "ruhig"
+   ],
+   "szene": "nacht",
+   "requisit": "globus"
+  },
+  {
+   "text": "Kleiner Trick für heute Nacht: Was funkelt, ist ein Stern. Folge für mehr Wissen!",
+   "wort": "Probier's aus",
+   "info": [
+    "Tipp",
+    "heute Nacht"
+   ],
+   "szene": "nacht",
+   "requisit": "",
+   "pose": "winken"
+  }
+ ],
+ "caption": "Warum funkeln Sterne, aber Planeten nicht? Der Grund liegt direkt über deinem Kopf.",
+ "hashtags": [
+  "#wissen",
+  "#lernenmittiktok",
+  "#sterne",
+  "#astronomie",
+  "#nachthimmel",
+  "#fakten",
+  "#wusstestdu"
+ ]
+}

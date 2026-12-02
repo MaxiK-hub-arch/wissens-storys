@@ -1,0 +1,93 @@
+{
+ "title": "Warum ist das Meer salzig?",
+ "palette": [
+  "#0b3d91",
+  "#1e6fd9",
+  "#7fdbff"
+ ],
+ "segments": [
+  {
+   "text": "Warum ist das Meer eigentlich salzig, aber Flüsse nicht?",
+   "wort": "Salziges Meer?",
+   "info": [
+    "Frage",
+    "?"
+   ],
+   "szene": "tag",
+   "requisit": "fragezeichen",
+   "pose": "denken"
+  },
+  {
+   "text": "Regen ist leicht sauer und löst über Millionen Jahre winzige Mengen Mineralien aus dem Gestein.",
+   "wort": "Aus Gestein",
+   "info": [
+    "Zeitraum",
+    "Mio. Jahre"
+   ],
+   "szene": "tag",
+   "requisit": "molekuele"
+  },
+  {
+   "text": "Flüsse tragen diese gelösten Salze ins Meer, aber in so kleinen Mengen, dass man sie nicht schmeckt.",
+   "wort": "Flüsse",
+   "info": [
+    "Salz im Fluss",
+    "sehr wenig"
+   ],
+   "szene": "tag",
+   "requisit": "globus"
+  },
+  {
+   "text": "Im Meer verdunstet das Wasser in der Sonne. Das Salz aber bleibt zurück.",
+   "wort": "Verdunstung",
+   "info": [
+    "Verdunstet",
+    "nur Wasser"
+   ],
+   "szene": "tag",
+   "requisit": ""
+  },
+  {
+   "text": "So hat sich das Salz über sehr lange Zeit angesammelt. Dazu kommen Mineralien aus Unterwasser-Vulkanen.",
+   "wort": "Angesammelt",
+   "info": [
+    "Extra-Quelle",
+    "Vulkane"
+   ],
+   "szene": "daemmerung",
+   "requisit": "molekuele",
+   "pose": "staunen"
+  },
+  {
+   "text": "Heute stecken in einem Liter Meerwasser etwa 35 Gramm Salz. Das sind ungefähr zwei Esslöffel.",
+   "wort": "35 Gramm",
+   "info": [
+    "Salz pro Liter",
+    "35 g"
+   ],
+   "szene": "abend",
+   "requisit": ""
+  },
+  {
+   "text": "Das meiste davon ist ganz normales Kochsalz. Folge für mehr Wissen!",
+   "wort": "Kochsalz",
+   "info": [
+    "Hauptbestandteil",
+    "NaCl"
+   ],
+   "szene": "abend",
+   "requisit": "",
+   "pose": "winken"
+  }
+ ],
+ "caption": "Warum ist das Meer salzig, aber Flüsse nicht? Die Antwort ist Millionen Jahre alt.",
+ "hashtags": [
+  "#wissen",
+  "#lernenmittiktok",
+  "#meer",
+  "#natur",
+  "#chemie",
+  "#fakten",
+  "#wusstestdu"
+ ]
+}

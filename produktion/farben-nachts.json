@@ -1,0 +1,93 @@
+{
+ "title": "Warum sehen wir nachts keine Farben?",
+ "palette": [
+  "#1b1440",
+  "#3a2266",
+  "#7fdbff"
+ ],
+ "segments": [
+  {
+   "text": "Warum sehen wir im Dunkeln fast keine Farben?",
+   "wort": "Keine Farben?",
+   "info": [
+    "Frage",
+    "?"
+   ],
+   "szene": "daemmerung",
+   "requisit": "fragezeichen",
+   "pose": "denken"
+  },
+  {
+   "text": "In deinem Auge gibt es zwei Arten von Sehzellen: Zapfen und Stäbchen.",
+   "wort": "Zwei Sehzellen",
+   "info": [
+    "Arten Sehzellen",
+    "2"
+   ],
+   "szene": "daemmerung",
+   "requisit": "auge"
+  },
+  {
+   "text": "Die Zapfen sehen Farben, brauchen dafür aber ziemlich viel Licht.",
+   "wort": "Zapfen",
+   "info": [
+    "Zapfen",
+    "ca. 6 Mio."
+   ],
+   "szene": "tag",
+   "requisit": "regenbogen"
+  },
+  {
+   "text": "Die Stäbchen sind extrem lichtempfindlich, können aber keine Farben unterscheiden.",
+   "wort": "Stäbchen",
+   "info": [
+    "Stäbchen",
+    "ca. 120 Mio."
+   ],
+   "szene": "abend",
+   "requisit": "auge"
+  },
+  {
+   "text": "Wird es dunkel, übernehmen die Stäbchen. Deshalb wirkt nachts alles grau.",
+   "wort": "Alles grau",
+   "info": [
+    "Nachts",
+    "nur Grautöne"
+   ],
+   "szene": "nacht",
+   "requisit": "",
+   "pose": "staunen"
+  },
+  {
+   "text": "Und weil in der Mitte deines Auges kaum Stäbchen sitzen, siehst du schwache Sterne besser, wenn du knapp daneben schaust.",
+   "wort": "Daneben schauen",
+   "info": [
+    "Trick",
+    "seitlich"
+   ],
+   "szene": "nacht",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Probier es heute Nacht aus! Folge für mehr Wissen.",
+   "wort": "Probier's aus",
+   "info": [
+    "Tipp",
+    "heute Nacht"
+   ],
+   "szene": "nacht",
+   "requisit": "",
+   "pose": "winken"
+  }
+ ],
+ "caption": "Warum ist nachts alles grau? Und wie du schwache Sterne trotzdem siehst.",
+ "hashtags": [
+  "#wissen",
+  "#lernenmittiktok",
+  "#auge",
+  "#biologie",
+  "#nacht",
+  "#fakten",
+  "#wusstestdu"
+ ]
+}
