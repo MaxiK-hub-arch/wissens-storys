@@ -1,0 +1,89 @@
+{
+ "title": "Phantom traffic jam",
+ "brand": "@whatif.lab",
+ "segments": [
+  {
+   "text": "What would happen if one driver in New York tapped the brakes for just two seconds?",
+   "wort": "",
+   "info": [
+    "Scenario",
+    "2 seconds"
+   ],
+   "shot": "aerial"
+  },
+  {
+   "text": "Nothing, you'd think. But traffic is a chain, and every link reacts a little late.",
+   "wort": "",
+   "info": [
+    "Reaction time",
+    "~1 s"
+   ],
+   "shot": "street"
+  },
+  {
+   "text": "The driver behind brakes a bit harder. The next one, harder still.",
+   "wort": "",
+   "info": [
+    "Brake wave",
+    "starts"
+   ],
+   "shot": "follow",
+   "brems": true
+  },
+  {
+   "text": "Within seconds, cars are stopping completely, and nobody can say why.",
+   "wort": "",
+   "info": [
+    "Cars stopped",
+    "dozens"
+   ],
+   "shot": "wave"
+  },
+  {
+   "text": "Physicists call it a phantom traffic jam. It moves backwards through the city at about twelve miles per hour.",
+   "wort": "",
+   "info": [
+    "Wave speed",
+    "~12 mph"
+   ],
+   "shot": "pullback"
+  },
+  {
+   "text": "In 2008, researchers in Japan proved it: twenty-two cars on a circular track created a jam with no obstacle at all.",
+   "wort": "",
+   "info": [
+    "Experiment",
+    "22 cars"
+   ],
+   "shot": "topdown"
+  },
+  {
+   "text": "The cure? Leave a bigger gap and drive smoothly. One calm driver can dissolve the whole wave.",
+   "wort": "",
+   "info": [
+    "The fix",
+    "bigger gap"
+   ],
+   "shot": "orbit"
+  },
+  {
+   "text": "Follow for one wild scenario every day.",
+   "wort": "",
+   "info": [
+    "New video",
+    "daily"
+   ],
+   "shot": "aerial"
+  }
+ ],
+ "caption": "What happens if ONE driver brakes for 2 seconds? This is how phantom traffic jams are born.",
+ "hashtags": [
+  "#whatif",
+  "#science",
+  "#traffic",
+  "#newyork",
+  "#physics",
+  "#learnontiktok",
+  "#didyouknow"
+ ]
+}
