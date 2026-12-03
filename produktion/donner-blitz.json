@@ -1,0 +1,93 @@
+{
+ "title": "Warum kommt der Donner nach dem Blitz?",
+ "palette": [
+  "#1b1440",
+  "#3a2266",
+  "#ffd23f"
+ ],
+ "segments": [
+  {
+   "text": "Warum hörst du den Donner immer erst nach dem Blitz?",
+   "wort": "Erst der Blitz?",
+   "info": [
+    "Frage",
+    "?"
+   ],
+   "szene": "abend",
+   "requisit": "fragezeichen",
+   "pose": "denken"
+  },
+  {
+   "text": "Ein Blitz erhitzt die Luft in Sekundenbruchteilen auf bis zu 30.000 Grad.",
+   "wort": "30.000 Grad",
+   "info": [
+    "Blitz-Temperatur",
+    "30.000 °C"
+   ],
+   "szene": "nacht",
+   "requisit": "lichtstrahlen",
+   "pose": "staunen"
+  },
+  {
+   "text": "Die Luft dehnt sich explosionsartig aus. Diese Druckwelle hörst du als Donner.",
+   "wort": "Druckwelle",
+   "info": [
+    "Donner ist",
+    "Schall"
+   ],
+   "szene": "nacht",
+   "requisit": "molekuele"
+  },
+  {
+   "text": "Licht ist aber fast eine Million Mal schneller als Schall.",
+   "wort": "Licht gewinnt",
+   "info": [
+    "Licht vs. Schall",
+    "~875.000×"
+   ],
+   "szene": "nacht",
+   "requisit": "lichtstrahlen"
+  },
+  {
+   "text": "Der Blitz ist also sofort bei dir. Der Donner braucht für einen Kilometer rund drei Sekunden.",
+   "wort": "3 Sekunden",
+   "info": [
+    "Schall pro km",
+    "~3 s"
+   ],
+   "szene": "nacht",
+   "requisit": ""
+  },
+  {
+   "text": "Zähl einfach die Sekunden bis zum Donner und teile durch drei. Dann weißt du, wie viele Kilometer das Gewitter entfernt ist.",
+   "wort": "Sekunden durch 3",
+   "info": [
+    "Formel",
+    "Sek. ÷ 3"
+   ],
+   "szene": "daemmerung",
+   "requisit": "fragezeichen"
+  },
+  {
+   "text": "Probier es beim nächsten Gewitter aus. Folge für mehr Wissen!",
+   "wort": "Probier's aus",
+   "info": [
+    "Tipp",
+    "zählen"
+   ],
+   "szene": "daemmerung",
+   "requisit": "",
+   "pose": "winken"
+  }
+ ],
+ "caption": "Warum hörst du den Donner erst nach dem Blitz? Mit diesem Trick weißt du, wie weit das Gewitter weg ist.",
+ "hashtags": [
+  "#wissen",
+  "#lernenmittiktok",
+  "#gewitter",
+  "#physik",
+  "#blitz",
+  "#fakten",
+  "#wusstestdu"
+ ]
+}
